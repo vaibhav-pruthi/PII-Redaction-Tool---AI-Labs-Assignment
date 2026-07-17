@@ -1,0 +1,62 @@
+[
+  {
+    "entity_type": "PERSON",
+    "text": "Arun Kumar",
+    "paragraph_index": 12,
+    "note": "Director name"
+  },
+  {
+    "entity_type": "PERSON",
+    "text": "Priya Sharma",
+    "paragraph_index": 15,
+    "note": "CFO name"
+  },
+  {
+    "entity_type": "PERSON",
+    "text": "Rahul Singh",
+    "paragraph_index": 22,
+    "note": "Board member"
+  },
+  {
+    "entity_type": "ORG",
+    "text": "KSH Infra Park IV Private Limited",
+    "paragraph_index": 4,
+    "note": "Company in header"
+  },
+  {
+    "entity_type": "ORG",
+    "text": "Securities and Exchange Board of India",
+    "paragraph_index": 8,
+    "note": "Regulator reference"
+  },
+  {
+    "entity_type": "ORG",
+    "text": "National Stock Exchange of India",
+    "paragraph_index": 9,
+    "note": "Stock exchange reference"
+  },
+  {
+    "entity_type": "EMAIL",
+    "text": "compliance@example.com",
+    "paragraph_index": 30,
+    "note": "Compliance email"
+  },
+  {
+    "entity_type": "PHONE",
+    "text": "+91 9876543210",
+    "paragraph_index": 31,
+    "note": "Contact phone"
+  },
+  {
+    "entity_type": "ADDRESS",
+    "text": "101 Business Park, Andheri East, Mumbai - 400069",
+    "paragraph_index": 35,
+    "note": "Registered office address"
+  },
+  {
+    "entity_type": "ADDRESS",
+    "text": "Plot No. 5, Sector 15, Navi Mumbai, Maharashtra",
+    "paragraph_index": 40,
+    "note": "Correspondence address"
+  }
+]

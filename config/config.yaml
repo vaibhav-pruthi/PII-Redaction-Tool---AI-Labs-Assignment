@@ -1,0 +1,16 @@
+# Configuration for PII Redaction Tool
+detection:
+  confidence_thresholds:
+    regex: 1.0
+    ner: 0.8
+  regex_patterns:
+    email: "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}"
+    ip: "\\b(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\b"
+    ssn: "\\b\\d{3}-\\d{2}-\\d{4}\\b"
+    credit_card: "\\b(?:\\d{4}[ -]?){3}\\d{4}\\b"
+    phone: "\\+?\\b(?:\\d{1,4}[ -]?)?\\(?\\d{3}\\)?[ -]?\\d{3}[ -]?\\d{4}\\b"
+    date_of_birth: "\\b\\d{2}[-/]\\d{2}[-/]\\d{4}\\b"
+
+faker:
+  seed: 42
+  locale: "en_US"
